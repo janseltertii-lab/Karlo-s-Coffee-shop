@@ -1,0 +1,16 @@
+{
+  "name": "karlos-coffee-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Coffee shop e-commerce app with a genuine GnuCOBOL order-processing backend.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js",
+    "build:cobol": "mkdir -p backend/bin && cobc -x -free -o backend/bin/order_processor backend/cobol/order_processor.cob",
+    "check": "node --check backend/server.js && node --check frontend/script.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

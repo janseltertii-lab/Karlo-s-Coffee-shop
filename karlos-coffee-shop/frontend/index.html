@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Order your favorite coffee at Karlo's Coffee Shop.">
+  <title>Karlo's Coffee Shop | Brewed for your day</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">A little coffee, a lot of good energy. ☕</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Karlo's Coffee Shop home">
+      <span class="brand-mark">K</span>
+      <span>KARLO'S <small>COFFEE SHOP</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#menu">Our menu</a><a href="#about">Our story</a>
+    </nav>
+    <button class="cart-button" id="cart-toggle" aria-label="Open shopping cart">
+      <span>Bag</span><span class="cart-count" id="cart-count">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">GOOD COFFEE. GOOD MOOD.</span>
+        <h1>Your daily cup<br>of <em>happy.</em></h1>
+        <p>Thoughtfully brewed favorites, made to brighten your everyday moments. Find your next go-to cup.</p>
+        <a class="primary-button" href="#menu">Explore the menu <span>↗</span></a>
+        <div class="hero-note"><span class="note-dot"></span> Freshly made, just for you</div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a cup of coffee">
+        <div class="hero-circle"></div>
+        <div class="coffee-beans bean-one">✦</div><div class="coffee-beans bean-two">✦</div>
+        <div class="hero-cup"><div class="cup-lid"></div><div class="cup-sleeve">K</div><div class="cup-shadow"></div></div>
+        <div class="hero-sticker">BREW<br>HAPPY</div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <div><span class="eyebrow">MADE WITH CARE</span><h2>Find your <em>favorite.</em></h2></div>
+        <p>From bold classics to little indulgences,<br>there's a cup for every kind of day.</p>
+      </div>
+      <div class="filter-row">
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="All">All drinks</button>
+          <button class="filter" data-filter="Cold Coffee">Cold coffee</button>
+          <button class="filter" data-filter="Hot Coffee">Hot coffee</button>
+          <button class="filter" data-filter="Signature">Signature</button>
+          <button class="filter" data-filter="Non-Coffee">Non-coffee</button>
+        </div>
+        <span class="stock-note" id="stock-note">Loading menu…</span>
+      </div>
+      <div class="product-grid" id="product-grid">
+        <div class="loading-card">Brewing up the menu…</div>
+      </div>
+    </section>
+
+    <section class="story-section" id="about">
+      <div class="story-icon">☕</div>
+      <div><span class="eyebrow">A SIMPLE LITTLE PROMISE</span><h2>Good things take<br><em>a little brewing.</em></h2></div>
+      <p>At Karlo's, every cup is a reason to slow down, recharge, and enjoy the moment. Thanks for making us part of your day.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">K</span><span>KARLO'S <small>COFFEE SHOP</small></span></a><span>Made for coffee moments. © <span id="year"></span> Karlo's Coffee Shop</span></footer>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-header"><div><span class="eyebrow">YOUR ORDER</span><h2>Shopping bag</h2></div><button class="icon-button" id="close-cart" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cart-items"><div class="empty-cart">Your bag is waiting for something delicious. ☕</div></div>
+    <div class="cart-footer">
+      <div class="cart-subtotal"><span>Estimated total</span><strong id="cart-total">₱0.00</strong></div>
+      <p class="checkout-note">Final total is calculated securely by our COBOL order processor.</p>
+      <button class="checkout-button" id="checkout-button" disabled>Place my order <span>→</span></button>
+      <p class="secure-note">✦ No payment is collected in this demo.</p>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modal-backdrop">
+    <section class="receipt-modal" role="dialog" aria-modal="true" aria-labelledby="receipt-title">
+      <button class="icon-button modal-close" id="close-receipt" aria-label="Close receipt">×</button>
+      <div class="receipt-check">✓</div><span class="eyebrow">ORDER CONFIRMED</span>
+      <h2 id="receipt-title">That's a good choice.</h2>
+      <p class="receipt-number" id="receipt-number"></p>
+      <div id="receipt-lines" class="receipt-lines"></div>
+      <div class="receipt-total"><span>Total processed by COBOL</span><strong id="receipt-total">₱0.00</strong></div>
+      <p class="receipt-foot">Thank you for choosing Karlo's Coffee Shop.</p>
+      <button class="primary-button receipt-done" id="receipt-done">Continue shopping</button>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

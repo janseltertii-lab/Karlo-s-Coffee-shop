@@ -1,0 +1,5 @@
+node_modules/
+backend/bin/
+.env
+.DS_Store
+*.log

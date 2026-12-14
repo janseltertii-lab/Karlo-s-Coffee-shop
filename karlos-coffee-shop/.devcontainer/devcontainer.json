@@ -1,0 +1,9 @@
+{
+  "name": "Karlo's Coffee Shop",
+  "build": { "dockerfile": "Dockerfile" },
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": { "label": "Karlo's Coffee Shop", "onAutoForward": "openBrowser" }
+  },
+  "postCreateCommand": "npm install && npm run build:cobol"
+}
